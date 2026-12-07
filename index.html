@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Howler Soundboard &amp; Playlist</title>
+    <link rel="stylesheet" href="style.css" />
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+  </head>
+  <body>
+    <main class="app-container">
+      <h1>Howler Audio Player</h1>
+      <p class="subtitle">Portfolio piece using Howler.js and JavaScript fundamentals</p>
+
+      <section class="controls">
+        <button id="play-first-btn" type="button">Play First Track</button>
+        <button id="stop-all-btn" type="button">Stop All</button>
+        <button id="add-track-btn" type="button">Add Track (push)</button>
+        <button id="remove-last-btn" type="button">Remove Last (pop)</button>
+      </section>
+
+      <section class="playlist-section">
+        <h2>Current Tracks</h2>
+        <ul id="track-list"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
