@@ -7,7 +7,7 @@ function getLibraryStatus(loaded) {
     return "Howler.js is ready.";
   }
   return "Howler.js failed to load.";
-}
+} 
 
 console.log(getLibraryStatus(isHowlerReady));
 
